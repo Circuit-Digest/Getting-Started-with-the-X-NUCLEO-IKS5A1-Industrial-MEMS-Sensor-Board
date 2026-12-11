@@ -14,7 +14,7 @@ The Arduino sketch streams one line of JSON over USB 20 times a second. The dash
 ## What's in this repo
 
 ```
-├── IKS5A1_Dashboard/
+├── Code/IKS5A1_Dashboard/
 │   └── IKS5A1_Dashboard.ino   # Arduino sketch for the NUCLEO-U083RC
 ├── dashboard/
 │   └── IKS5A1_Dashboard.html  # Web dashboard (open in Chrome or Edge)
